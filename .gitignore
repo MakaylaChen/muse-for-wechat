@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+data/
+session.json
+ui-access.json
+owner.json
+contacts.json
+messages.sqlite3*
+qrcode.*
+.DS_Store

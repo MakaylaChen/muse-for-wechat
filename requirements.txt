@@ -1,0 +1,2 @@
+# Text-only desktop runtime; no LLM SDK or API key required.
+qrcode==8.2
